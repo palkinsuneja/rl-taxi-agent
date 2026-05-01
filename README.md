@@ -132,4 +132,4 @@ Built as part of the [Machine Learning Specialization](https://coursera.org/veri
 
 ## 👩‍💻 Author
 
-**Palkin Suneja** — [GitHub](https://github.com/yourusername) · [LinkedIn](https://linkedin.com/in/yourusername)
+**Palkin Suneja** — [GitHub](https://github.com/yourusername) · [LinkedIn](https://linkedin.com/in/palkinsuneja)
